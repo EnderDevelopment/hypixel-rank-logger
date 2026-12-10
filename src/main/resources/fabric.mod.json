@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "hypixelranklog",
+  "version": "1.0.0",
+  "name": "Hypixel Rank Join/Leave Logger",
+  "description": "Monitors Hypixel chat for staff ranks joining or leaving the network and logs them with a configurable rank/name template.",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.example.hypixelranklog.HypixelRankLogMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
